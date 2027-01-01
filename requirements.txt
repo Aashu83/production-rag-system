@@ -1,0 +1,17 @@
+# Core LLM & embeddings
+google-genai>=1.0.0
+python-dotenv>=1.0.1
+
+# Vector store & sparse search
+chromadb>=0.6.0
+rank-bm25>=0.2.2
+
+# Token-aware chunking
+tiktoken>=0.8.0
+
+# Optional PDF loading & cross-encoder reranking
+pypdf>=5.0.0
+sentence-transformers>=3.3.0
+
+# Testing
+pytest>=8.3.0
