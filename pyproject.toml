@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "production-rag-system"
+version = "0.1.0"
+description = "Hybrid RAG pipeline with Chroma dense search, BM25 sparse search, RRF, cross-encoder reranking, and Gemini citations."
+readme = "README.md"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-q"
